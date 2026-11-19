@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /workspaces/PLUSIi/clab3
+CMAKE_SOURCE_DIR = /home/user/PLUSIi/clab3
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /workspaces/PLUSIi/clab3/build
+CMAKE_BINARY_DIR = /home/user/PLUSIi/clab3/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/clab3.dir/depend.make
@@ -70,32 +70,32 @@ include CMakeFiles/clab3.dir/progress.make
 include CMakeFiles/clab3.dir/flags.make
 
 CMakeFiles/clab3.dir/clab3.cpp.o: CMakeFiles/clab3.dir/flags.make
-CMakeFiles/clab3.dir/clab3.cpp.o: /workspaces/PLUSIi/clab3/clab3.cpp
+CMakeFiles/clab3.dir/clab3.cpp.o: /home/user/PLUSIi/clab3/clab3.cpp
 CMakeFiles/clab3.dir/clab3.cpp.o: CMakeFiles/clab3.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/clab3.dir/clab3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/clab3.dir/clab3.cpp.o -MF CMakeFiles/clab3.dir/clab3.cpp.o.d -o CMakeFiles/clab3.dir/clab3.cpp.o -c /workspaces/PLUSIi/clab3/clab3.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/user/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/clab3.dir/clab3.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/clab3.dir/clab3.cpp.o -MF CMakeFiles/clab3.dir/clab3.cpp.o.d -o CMakeFiles/clab3.dir/clab3.cpp.o -c /home/user/PLUSIi/clab3/clab3.cpp
 
 CMakeFiles/clab3.dir/clab3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/clab3.dir/clab3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspaces/PLUSIi/clab3/clab3.cpp > CMakeFiles/clab3.dir/clab3.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/user/PLUSIi/clab3/clab3.cpp > CMakeFiles/clab3.dir/clab3.cpp.i
 
 CMakeFiles/clab3.dir/clab3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/clab3.dir/clab3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/PLUSIi/clab3/clab3.cpp -o CMakeFiles/clab3.dir/clab3.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/user/PLUSIi/clab3/clab3.cpp -o CMakeFiles/clab3.dir/clab3.cpp.s
 
 CMakeFiles/clab3.dir/tests.cpp.o: CMakeFiles/clab3.dir/flags.make
-CMakeFiles/clab3.dir/tests.cpp.o: /workspaces/PLUSIi/clab3/tests.cpp
+CMakeFiles/clab3.dir/tests.cpp.o: /home/user/PLUSIi/clab3/tests.cpp
 CMakeFiles/clab3.dir/tests.cpp.o: CMakeFiles/clab3.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/clab3.dir/tests.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/clab3.dir/tests.cpp.o -MF CMakeFiles/clab3.dir/tests.cpp.o.d -o CMakeFiles/clab3.dir/tests.cpp.o -c /workspaces/PLUSIi/clab3/tests.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/user/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/clab3.dir/tests.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/clab3.dir/tests.cpp.o -MF CMakeFiles/clab3.dir/tests.cpp.o.d -o CMakeFiles/clab3.dir/tests.cpp.o -c /home/user/PLUSIi/clab3/tests.cpp
 
 CMakeFiles/clab3.dir/tests.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/clab3.dir/tests.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspaces/PLUSIi/clab3/tests.cpp > CMakeFiles/clab3.dir/tests.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/user/PLUSIi/clab3/tests.cpp > CMakeFiles/clab3.dir/tests.cpp.i
 
 CMakeFiles/clab3.dir/tests.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/clab3.dir/tests.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/PLUSIi/clab3/tests.cpp -o CMakeFiles/clab3.dir/tests.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/user/PLUSIi/clab3/tests.cpp -o CMakeFiles/clab3.dir/tests.cpp.s
 
 # Object files for target clab3
 clab3_OBJECTS = \
@@ -111,7 +111,7 @@ clab3: CMakeFiles/clab3.dir/build.make
 clab3: /usr/lib/libCatch2Main.a
 clab3: /usr/lib/libCatch2.a
 clab3: CMakeFiles/clab3.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspaces/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable clab3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/user/PLUSIi/clab3/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable clab3"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/clab3.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -123,6 +123,6 @@ CMakeFiles/clab3.dir/clean:
 .PHONY : CMakeFiles/clab3.dir/clean
 
 CMakeFiles/clab3.dir/depend:
-	cd /workspaces/PLUSIi/clab3/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /workspaces/PLUSIi/clab3 /workspaces/PLUSIi/clab3 /workspaces/PLUSIi/clab3/build /workspaces/PLUSIi/clab3/build /workspaces/PLUSIi/clab3/build/CMakeFiles/clab3.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/user/PLUSIi/clab3/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user/PLUSIi/clab3 /home/user/PLUSIi/clab3 /home/user/PLUSIi/clab3/build /home/user/PLUSIi/clab3/build /home/user/PLUSIi/clab3/build/CMakeFiles/clab3.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/clab3.dir/depend
 

@@ -1,0 +1,3 @@
+/home/user/PLUSIi/clab5/build-leak/CMakeFiles/app.dir
+/home/user/PLUSIi/clab5/build-leak/CMakeFiles/edit_cache.dir
+/home/user/PLUSIi/clab5/build-leak/CMakeFiles/rebuild_cache.dir
